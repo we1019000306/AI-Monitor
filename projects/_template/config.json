@@ -1,0 +1,5 @@
+{
+  "company_name": "公司名称",
+  "base_url": "http://localhost:9527",
+  "refresh_interval": 30
+}

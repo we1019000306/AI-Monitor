@@ -1,1 +1,0 @@
-﻿c=open('aimon/data/repository.py','r',encoding='utf-8').read().replace('open(config_path,\"r\")','open(config_path,\"r\",encoding=\"utf-8\")');open('aimon/data/repository.py','w',encoding='utf-8').write(c);print('done')

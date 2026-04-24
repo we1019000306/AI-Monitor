@@ -1,0 +1,27 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 9527
+  },
+  "ai": {
+    "hardware": "auto",
+    "confidence": 0.25,
+    "max_batch": 1
+  },
+  "alert": {
+    "enabled": true,
+    "channels": [
+      "log"
+    ],
+    "cooldown": 300
+  },
+  "plugins": {
+    "active": "drill",
+    "auto_load": true
+  },
+  "storage": {
+    "max_items": 10000,
+    "persist": true,
+    "backup_interval": 3600
+  }
+}
